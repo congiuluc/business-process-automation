@@ -4,6 +4,6 @@
 
 azure-functions
 -f https://download.pytorch.org/whl/torch_stable.html
-torch==1.11.0+cpu
+torch==2.4.0
 transformers
 nltk
